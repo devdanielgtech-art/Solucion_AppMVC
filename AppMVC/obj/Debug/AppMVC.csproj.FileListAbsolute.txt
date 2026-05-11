@@ -1,0 +1,20 @@
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.csproj.AssemblyReference.cache
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.View.Form1.resources
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.Properties.Resources.resources
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.csproj.GenerateResource.cache
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.csproj.CoreCompileInputs.cache
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\bin\Debug\AppMVC.exe.config
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\bin\Debug\AppMVC.exe
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\bin\Debug\AppMVC.pdb
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.exe
+C:\Users\LabIA-PC09\Desktop\ING SOFTWARE\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.pdb
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.csproj.AssemblyReference.cache
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.View.Form1.resources
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.Properties.Resources.resources
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.csproj.GenerateResource.cache
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\bin\Debug\AppMVC.exe.config
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\bin\Debug\AppMVC.exe
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\bin\Debug\AppMVC.pdb
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.exe
+C:\Users\USUARIO\source\repos\copia de datos\Solucion_AppMVC\AppMVC\obj\Debug\AppMVC.pdb
